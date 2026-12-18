@@ -1,0 +1,40 @@
+# 🔑 Секреты: файл с токеном бота. В Git попадает только шаблон .env.example
+.env
+.env.*
+!.env.example
+
+# 🗄️ База данных SQLite и её временные файлы (создаётся при запуске)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# 📎 Файлы, которые бот отдаёт пользователям (например, tasks.csv)
+*.csv
+
+# 🐍 Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 📦 Виртуальные окружения и сборки
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# 🛠️ Настройки редакторов и ОС
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 📝 Логи и прочее
+*.log
